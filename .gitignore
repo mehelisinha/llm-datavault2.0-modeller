@@ -18,7 +18,7 @@ docs_html/
 .structurizr
 .DS_Store
 PRIVAT/
-.egg-info
+*.egg-info/
 
 # AI layer
 .env

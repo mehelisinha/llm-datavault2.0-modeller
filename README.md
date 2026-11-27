@@ -88,7 +88,7 @@ The system has three more features.
 
    ```bash
    uv venv
-   uv pip install -e ".[dev]"
+   uv pip install -e ".[dev,ai]"
    ```
 
 2. Copy `.env.template` to `.env` and fill in your own values. Never commit the `.env` file.
